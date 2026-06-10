@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="FocusFlow is a cognitive training game prototype that helps users practice pattern recognition, attention, and prediction speed through short interactive challenges." />
+  <title>FocusFlow — Pattern & Cognitive Training Game</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#game">Skip to game</a>
+
+  <header class="hero">
+    <nav class="nav" aria-label="Main navigation">
+      <div class="brand"><span class="brand-mark">FF</span><span>FocusFlow</span></div>
+      <div class="nav-links">
+        <a href="#problem">Problem</a>
+        <a href="#game">Play</a>
+        <a href="#case-study">Case Study</a>
+      </div>
+    </nav>
+
+    <section class="hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow">Cognitive Training · Pattern Recognition</p>
+        <h1>Train focus through fast pattern prediction.</h1>
+        <p>
+          FocusFlow is a mobile-first cognitive game where users observe visual sequences, predict the next pattern, and improve attention through quick feedback loops.
+        </p>
+        <div class="actions">
+          <a class="button primary" href="#game">Start Training</a>
+          <a class="button secondary" href="#case-study">View Case Study</a>
+        </div>
+      </div>
+
+      <div class="hero-visual" aria-hidden="true">
+        <div class="pulse-ring"></div>
+        <div class="pattern-orbit">
+          <span class="tile blue"></span>
+          <span class="tile purple"></span>
+          <span class="tile green"></span>
+          <span class="tile yellow"></span>
+        </div>
+        <div class="score-float"><span>Focus Score</span><strong>87</strong></div>
+      </div>
+    </section>
+  </header>
+
+  <main>
+    <section id="problem" class="section two-column">
+      <div>
+        <p class="eyebrow">The Problem</p>
+        <h2>Focus is harder to maintain when digital experiences constantly compete for attention.</h2>
+      </div>
+      <div class="text-stack">
+        <p>
+          Many users want to improve concentration, observation, and quick thinking, but typical training tools can feel repetitive or intimidating.
+        </p>
+        <p>
+          FocusFlow explores a playful approach: short visual challenges, instant feedback, and a simple performance summary that encourages improvement without pressure.
+        </p>
+      </div>
+    </section>
+
+    <section id="game" class="section game-shell" aria-labelledby="game-title">
+      <div class="section-heading">
+        <p class="eyebrow">Interactive Prototype</p>
+        <h2 id="game-title">Predict the next tile</h2>
+        <p>Watch the pattern, choose what comes next, and build your focus streak.</p>
+      </div>
+
+      <div class="game-layout">
+        <aside class="panel stats-panel" aria-label="Training statistics">
+          <h3>Session Stats</h3>
+          <div class="stat-card highlight"><strong id="score">0</strong><span>focus score</span></div>
+          <div class="stat-grid">
+            <div class="stat-card"><strong id="streak">0</strong><span>streak</span></div>
+            <div class="stat-card"><strong id="round">1</strong><span>round</span></div>
+          </div>
+          <div class="mode-card">
+            <label for="modeSelect">Training mode</label>
+            <select id="modeSelect">
+              <option value="color">Color Pattern</option>
+              <option value="shape">Shape Pattern</option>
+              <option value="mixed">Mixed Challenge</option>
+            </select>
+          </div>
+        </aside>
+
+        <section class="training-panel" aria-label="Pattern training area">
+          <div class="timer-wrap">
+            <span>Time</span>
+            <strong id="timer">15</strong>
+          </div>
+          <div id="sequence" class="sequence" aria-label="Pattern sequence"></div>
+          <div class="question-card">
+            <span>What comes next?</span>
+            <div id="options" class="options"></div>
+          </div>
+          <div class="game-actions">
+            <button id="startBtn" class="button primary">Start Round</button>
+            <button id="resetBtn" class="button secondary">Reset Session</button>
+          </div>
+          <p id="liveStatus" class="live-status" aria-live="polite">Press Start Round to begin.</p>
+        </section>
+
+        <aside class="panel insights-panel" aria-label="Training insights">
+          <h3>Focus Insights</h3>
+          <div id="insightList" class="insight-list"></div>
+          <div class="tip-card">
+            <strong>Training tip</strong>
+            <p>Look for the rule, not just the tile: alternating colors, repeated shapes, or increasing sequence length.</p>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section cards-section">
+      <div class="section-heading narrow">
+        <p class="eyebrow">Learning Value</p>
+        <h2>What FocusFlow trains</h2>
+      </div>
+      <div class="cards-grid">
+        <article class="info-card"><span class="icon">◎</span><h3>Attention</h3><p>Users practice staying present while observing short visual sequences.</p></article>
+        <article class="info-card"><span class="icon">↦</span><h3>Prediction</h3><p>Players identify the underlying rule and predict the next item.</p></article>
+        <article class="info-card"><span class="icon">⚡</span><h3>Speed</h3><p>Timed rounds train quick decision-making while keeping feedback lightweight.</p></article>
+      </div>
+    </section>
+
+    <section id="case-study" class="section case-study">
+      <p class="eyebrow">Mini Case Study</p>
+      <h2>Mobile-first cognitive training through playful micro-challenges</h2>
+      <div class="case-grid">
+        <div><h3>Target users</h3><p>Students and busy learners who want short focus exercises that can be completed in under one minute.</p></div>
+        <div><h3>My role</h3><p>Product concept, UI design, frontend development, game logic, feedback design, and session metrics.</p></div>
+        <div><h3>Tech stack</h3><p>HTML, CSS, JavaScript, LocalStorage, responsive UI, and accessible status updates.</p></div>
+        <div><h3>Future improvement</h3><p>Develop as a SwiftUI iOS app with haptics, Game Center achievements, adaptive difficulty, and Health-style focus insights.</p></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Built by Fajar Kurnia — Software Developer & Digital Enthusiast</p>
+    <p><a href="https://fajar-kurnia.vercel.app/">Portfolio</a> · <a href="https://github.com/fajarkurnia0388">GitHub</a></p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
